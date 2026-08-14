@@ -1,0 +1,110 @@
+:root {
+    --navbar-background: #202020          ;
+    --navbar-button-background: #3f3f3f;
+    --navbar-button-color: #dadada;
+    --navbar-button-font: "Roboto";
+    --navbar-button-font-size: 16px;
+    --editor-background: #383838;
+    --editor-color: #dadada;
+    --editor-font: "Jet Brains Mono";
+    --editor-font-size: 12px;
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  src: url("assets/CourierPrime-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Inconsolata";
+  src: url("assets/Inconsolata-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Jet Brains Mono";
+  src: url("assets/JetBrainsMono-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("assets/Roboto-Regular.ttf") format("truetype");
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+#navbar {
+    width: 100%;
+    height: 32px;
+    padding: 4px;
+    gap: 4px;
+    background: var(--navbar-background);
+    box-sizing: border-box;
+    display: flex;
+    flex-shrink: 0;
+}
+
+.navbar-button {
+    background: var(--navbar-button-background);
+    color: var(--navbar-button-color);
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 4px;
+    padding: 4px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-family: var(--navbar-button-font);
+    font-size: var(--navbar-button-font-size);
+}
+
+#settings-button {
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-left: auto;
+}
+
+#settings-button img {
+    max-width: 100%;
+    height: auto; 
+    cursor: pointer;
+}
+
+#editor-container {
+    flex: 1;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+#editor {
+    font-family: var(--editor-font);
+    font-size: var(--editor-font-size);
+    background: var(--editor-background);
+    color: var(--editor-color);
+    height: 100%;
+    width: 100%;
+    padding: 4px;
+    resize: none;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+}
+
+#file-input {
+    display: none;
+}
